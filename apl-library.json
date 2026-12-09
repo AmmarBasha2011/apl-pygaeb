@@ -1,20 +1,20 @@
 {
-  "name": "pygaeb",
-  "package": "pyGAEB",
-  "version": "1.0.0",
-  "title": "مكتبة pygaeb — مكتبة pygaeb للغة APL للغة APL",
-  "description": "مكتبة pygaeb للغة APL. كلمات عربية للغة APL تلف حزمة pygaeb.",
-  "entry": "pygaeb_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyGAEB"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pygaeb"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pygaeb"
+ "name": "pygaeb",
+ "package": "pyGAEB",
+ "version": "1.0.0",
+ "title": "مكتبة pygaeb للغة APL",
+ "description": "مكتبة pygaeb للغة APL. كلمات عربية للغة APL تلف حزمة pygaeb.",
+ "entry": "pygaeb_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyGAEB"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pygaeb"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pygaeb"
 }
